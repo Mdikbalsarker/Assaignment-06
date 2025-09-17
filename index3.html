@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Earth</title>
+    <link rel="shortcut icon" href="" type="image/x-icon">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./tailwind.config.js">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+    <nav class="navbar bg-green-500 w-full h-[50px] justify-between items-center flex md:flex-row">
+        <div class="left text-white font-bold text-3xl px-5">GREEN EARTH</div>
+        <div class="middle text-white font-bold text-xl px-5">
+        <ul class="flex flex-row gap-7">
+            <li>About</li>
+            <li>Gallery</li>
+            <li>Plant & Trees</li>
+        </ul>
+        </div>
+        <div class="right btn btn-primary bg-white text-blue-400">GREEN EARTH</div>
+    </nav>
+<section class="banner flex flex-row last:items-center text-center justify-center items-center bg-slate-200 py-10 ">
+    <div class=""><img src="./assets/hero-leaf1.png" alt=""></div>
+    <div class="space-y-6 text-center p-6 bg-green-300 m ">
+        <h2 class="text-4xl font-bold">Plant a Tree, Grow a Future</h2>
+        <p class="text-xl">Join our mission to plant 1 million trees and make the Earth greener for future
+generations.</p>
+<button class="btn btn-primary bg-yellow-400 rounded-4xl border-none text-green-200 text-xl">Get Involved </button>
+    </div>
+    <div><img src="./assets/hero-leaf2.png" alt=""></div>
+</section>
+<section class="w-full bg-green-200 h-auto mx-auto">
+    <div class="text-bold text-3xl items-center text-center py-10"><h2>Choose Your Trees</h2></div>
+    <div class="w-11/12 bg-blue-100 mx-auto  grid grid-cols-15 space-x-5 gap-2  ">
+    <div class="col-span-3 bg-slate-300">
+        <aside>
+            <h2 class="font-bold text-2xl p-2">Categories</h2>
+            <button id="trees-category" class="btn btn-primary bg-green-400 w-full py-2">All Trees</button>
+           <ul id="trees-List" class="p-2">
+
+           </ul>
+
+        </aside>
+    </div>
+ <div id="trees-List-all" class="col-span-9 grid grid-cols-3 gap-5">
+ </div>
+<div  class="col-span-3 bg-slate-300 p-4 rounded-lg">
+        <h2 class="font-bold text-2xl mb-4">Your Cart</h2>
+        <div id="cart-container" class="space-y-3">
+        </div>
+        <hr class="my-4 border-gray-400">
+        <div class="flex flrx-row items-center justify-between px-1 mt-6 font-bold text-lg">
+           <div><h3>Total</h3></div> 
+            <div class="flex flex-row items-center justify-center gap-5">
+                <div><img  class="w-[10px] h-[10px]" src="./assets/taka-symbol.png" ></div>
+                <div><span id="cart-total-price">0.00</span></div></div>
+        </div>
+ </div>
+ <!-- -------------------------------------------------------About Green Earth------------------------ -->
+</section>
+<section class="campaign w-9/12 mx-auto bg-lime-200">
+    <div class="text-center items-center justify-center"><h2 class="campaign-heading font-bold text-4xl space-y-5">About the Campaign</h2></div>
+        <div class=" grid grid-cols-2 items-center text-center justify-between gap-5">
+            <div class="col-span-1  pt-3"><img src="./assets/about.png" alt=""></div>
+            <div class="col-span-1 space-y-1"><div><p  class="text-left p-5">Green Earth is a global tree plantation initiative dedicated to fighting climate change. Since our start, we’ve planted over 500,000 trees worldwide. By joining our campaign, you help restore forests, create habitats for wildlife, and combat global warming.</p></div>
+                  <div class="text-left px-10"> <li>Restoration of natural habitats</li>
+                <li>Improvement of air quality</li>
+                <li>Support for local communities</li></div>
+            </div>
+        </div>
+</section>
+<!-- ---------------------------------------------------------Impact Section------------------------------ -->
+<section class="bg-[#CFF0DC] p-10" >
+<div  >
+    <div class="w-full text-center  mx-auto"><h1 class="font-bold text-4xl  p-10">Our Impact</h1></div>
+<div class="w-9/12 grid grid-cols-3 gap-5 mx-auto">
+    <div class=" w-full bg-white h-[100px] p-5 justify-center items-center text-center rounded-xl">
+        <h1 class="font-bold text-3xl">500K+</h1>
+        <p class="font-semibold text-gray-500">Trees Planted</p>
+    </div>
+    <div class=" w-full bg-white h-[100px] p-5 justify-center items-center text-center rounded-xl">
+        <h1 class="font-bold text-3xl">120+</h1>
+        <p class="font-semibold text-gray-500">Communities Involved</p>
+    </div>
+    <div class=" w-full bg-white h-[100px] p-5 justify-center items-center text-center rounded-xl">
+        <h1 class="font-bold text-3xl">30+</h1>
+        <p class="font-semibold text-gray-500">Countries Reached</p>
+    </div>
+</div>
+</div>
+</section>
+<!-- -----------------------------------subscription Section-------------------------------- -->
+ <section class="w-full mx-auto bg-[#1d5f3b] p-10" >
+    <div class="mx-auto">
+        <div class="w-[500px] bg-white mx-auto p-5 rounded-xl ">
+    <h1 class="p-4 font-semibold text-3xl text-center ">Plant a Tree Today</h1>
+    <div class="">
+        <form action="" class="space-y-3 ">
+            <input class="gap-5 p-1 w-full  rounded-xl"type="text" placeholder="Your Name">
+            <input class="gap-5 p-1 w-full  rounded-xl" type="text" placeholder="Your Email Address">
+        <select class ="w-full gap-5 p-1 rounded-xl text-gray-500" name="device" id="device-select">
+            <option  value="">Number of Trees</option>
+            <option value="phone">10</option>
+            <option value="laptop">50</option>
+            <option value="tablet">100</option>
+        </select>
+            <button class="btn btn-primary bg-yellow-500 w-full rounded-3xl border-none text-xl">Donate Now</button>
+        </form>
+    </div>
+</div>
+</div>
+</section>
+<!-- -----------------------footer---------------------------- -->
+ <section class="flex p-5 bg-[#14532D] mx-auto ">
+    <div class="w-full mx-auto text-center"> <p class=" text-xl text-white">© 2025 Green Earth. All Rights Reserved.</p></div>
+   
+ </section>
+<script src="./assaignment-06.js"></script>
+</body>
+</html>
